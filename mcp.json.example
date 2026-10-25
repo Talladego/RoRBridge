@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ror-mcp": {
+      "command": "python",
+      "args": [
+        "C:/Users/<you>/Documents/GitHub/RoRBridge/server.py"
+      ],
+      "env": {
+        "ROR_GAME_ROOT": "C:/Users/<you>/Games/Return of Reckoning",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

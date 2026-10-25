@@ -1,0 +1,3 @@
+<Interface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../Interface.xsd">
+    <!-- RoRBridge.lua is loaded via RoRBridge.mod <Files>; do not Script-load it again here. -->
+</Interface>
